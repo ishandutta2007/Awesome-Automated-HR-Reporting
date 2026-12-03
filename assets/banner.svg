@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Automated HR Reporting Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Glowing Orbs (Background Layer) -->
+  <circle cx="220" cy="110" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="110;150;110" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="210" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="210;170;210" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Analytics Bars (Right Side Background) -->
+  <g opacity="0.28">
+    <rect x="920" y="180" width="24" height="90" rx="4" fill="#38bdf8">
+      <animate attributeName="height" values="90;130;90" dur="3.2s" repeatCount="indefinite" />
+      <animate attributeName="y" values="180;140;180" dur="3.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="956" y="140" width="24" height="130" rx="4" fill="#818cf8">
+      <animate attributeName="height" values="130;85;130" dur="3.8s" repeatCount="indefinite" />
+      <animate attributeName="y" values="140;185;140" dur="3.8s" repeatCount="indefinite" />
+    </rect>
+    <rect x="992" y="110" width="24" height="160" rx="4" fill="#c084fc">
+      <animate attributeName="height" values="160;115;160" dur="4.1s" repeatCount="indefinite" />
+      <animate attributeName="y" values="110;155;110" dur="4.1s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1028" y="150" width="24" height="120" rx="4" fill="#38bdf8">
+      <animate attributeName="height" values="120;155;120" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="y" values="150;115;150" dur="3.5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1064" y="125" width="24" height="145" rx="4" fill="#818cf8">
+      <animate attributeName="height" values="145;95;145" dur="4.4s" repeatCount="indefinite" />
+      <animate attributeName="y" values="125;175;125" dur="4.4s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Animated Pulse Line -->
+  <path d="M 60 265 Q 240 245 420 265 T 780 260 T 1140 265" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.6">
+    <animate attributeName="stroke-dashoffset" values="0;-36" dur="2.5s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Foreground Title & Subtitle (Always on top, never hidden) -->
+  <g>
+    <rect x="60" y="56" width="210" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" />
+    <text x="165" y="76" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#38bdf8" letter-spacing="1.2">
+      CURATED OPEN-SOURCE LIST
+    </text>
+
+    <text x="60" y="142" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Automated HR Reporting
+    </text>
+
+    <text x="60" y="186" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" font-weight="400" fill="#cbd5e1">
+      Open-Source People Analytics, Self-Hosted BI, GenBI &amp; Scheduled Push Reporting
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(60, 212)">
+      <rect x="0" y="0" width="145" height="30" rx="8" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.4" />
+      <text x="72" y="20" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Self-Hosted BI</text>
+
+      <rect x="160" y="0" width="155" height="30" rx="8" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.4" />
+      <text x="237" y="20" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">HRIS &amp; Payroll</text>
+
+      <rect x="330" y="0" width="150" height="30" rx="8" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.4" />
+      <text x="405" y="20" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">GenBI &amp; ETL</text>
+    </g>
+  </g>
+</svg>
