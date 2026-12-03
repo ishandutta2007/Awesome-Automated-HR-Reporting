@@ -134,24 +134,19 @@ A curated list of the best open-source automated HR reporting & people analytics
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global HR and people analytics market is valued at approximately **$5.3B–$5.7B in 2026** (expanding to **$9.6B–$12.2B** when including broader AI copilots and HCM reporting layers), growing at a **13%–14% CAGR**. The sector is **fragmented at the macro level**—with thousands of niche BI, dashboarding, and point-solution vendors—yet **moderately concentrated at the enterprise core**, where major HCM and cloud BI suites (such as Microsoft, Google, Salesforce/Tableau, and Workday) capture significant market share and drive ongoing consolidation.
 
-* [Paycom Push Reporting & Direct Data Exchange](https://paycom.com) - Automated HR and payroll reporting engine that schedules and pushes custom workforce, attendance, tax, and labor-allocation reports directly to stakeholders.
-
-* [Domo (Domo.AI)](https://domo.com) - Cloud-based BI and data experience platform offering real-time HR executive scorecards, scheduled report distribution, and automated alerts.
-
-* [Google Looker & Looker Studio](https://google.com) - Enterprise BI and LookML semantic modeling platform providing governed people analytics dashboards, scheduled deliveries, and Gemini conversational querying.
-
-* [Tableau (Tableau Pulse & Cloud)](https://tableau.com) - Visual analytics platform delivering personalized AI-powered HR metric digests (Tableau Pulse), automated trend alerts, and interactive workforce dashboards.
-
-* [Microsoft Power BI (with Copilot)](https://microsoft.com) - Enterprise cloud BI platform featuring scheduled report subscriptions, row-level HR security, and Copilot narrative summaries.
-
-* [Mode (ThoughtSpot)](https://mode.com) - Collaborative business intelligence and data science platform uniting SQL, Python/R notebooks, and scheduled visual HR reporting.
-
-* [Sigma Computing](https://sigmacomputing.com) - Cloud-native spreadsheet-interface BI platform enabling HR and finance teams to build live headcount models and scheduled executive reports.
-
-* [Metabase Cloud](https://metabase.com) - Fully managed hosted version of Metabase offering automated Slack/email dashboard pulses, embedded analytics, and interactive exploration.
-
-* [Klipfolio (Klips & PowerMetrics)](https://klipfolio.com) - Cloud BI and KPI dashboarding platform designed for tracking and sharing real-time HR, recruiting, and operational metrics.
-
-* [Geckoboard](https://geckoboard.com) - Real-time KPI dashboard software built for displaying live team metrics on TV screens and sending automated Slack and email snapshots.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Microsoft Power BI (with Copilot)](https://microsoft.com) | Enterprise cloud BI platform featuring scheduled report subscriptions, row-level HR security, and Copilot narrative summaries. | **$14/user/month** (Power BI Pro, billed annually) | **Free forever ($0):** Individual report creation & exploration only; cannot share or publish to shared workspaces. | **~$331.8B** annual revenue (Microsoft) |
+| [Google Looker & Looker Studio](https://google.com) | Enterprise BI and LookML semantic modeling platform providing governed people analytics dashboards, scheduled deliveries, and Gemini conversational querying. | **$9/user/project/month** (Looker Studio Pro); **$5,000/month** (Looker platform) | **Free forever ($0):** Looker Studio Standard is free for creators & viewers with native Google connectors and basic daily email scheduling. | **~$350B+** annual revenue (Alphabet / Google) |
+| [Tableau (Tableau Pulse & Cloud)](https://tableau.com) | Visual analytics platform delivering personalized AI-powered HR metric digests (Tableau Pulse), automated trend alerts, and interactive workforce dashboards. | **$15/user/month** (Viewer) / **$75/user/month** (Creator, min. 1 required, billed annually) | **14-day free trial** for Tableau Cloud; **Tableau Public** is free forever for non-commercial use (all published data is public). | **$15.7B** acquisition by Salesforce (~$37B+ parent revenue) |
+| [Paycom Push Reporting & Direct Data Exchange](https://paycom.com) | Automated HR and payroll reporting engine that schedules and pushes custom workforce, attendance, tax, and labor-allocation reports directly to stakeholders. | **~$12–$18 PEPM** (payroll-only est.) / **~$25–$35 PEPM** (full HCM est.) + setup fee | **No free tier or self-serve free trial;** guided custom demos available upon request. | **~$2.05B** annual revenue (~$10.5B–$11.1B market cap) |
+| [Mode (ThoughtSpot)](https://mode.com) | Collaborative business intelligence and data science platform uniting SQL, Python/R notebooks, and scheduled visual HR reporting. | **$25/user/month** (ThoughtSpot Essentials, billed annually) | **Free for 1 year** (Embedded Developer Plan, up to 10 users & 25M rows). | **~$150M+** ARR, **$4.2B** valuation (ThoughtSpot; acquired Mode for $200M) |
+| [Sigma Computing](https://sigmacomputing.com) | Cloud-native spreadsheet-interface BI platform enabling HR and finance teams to build live headcount models and scheduled executive reports. | **~$17,500+/year** (est. entry annual contract; sales-led) | **No self-service free tier or public trial;** guided PoC / sandbox trial available via sales. | **~$200M** ARR, **$3B** valuation |
+| [Domo (Domo.AI)](https://domo.com) | Cloud-based BI and data experience platform offering real-time HR executive scorecards, scheduled report distribution, and automated alerts. | **~$30,000/year** (est. entry consumption-based contract) | **30-day free trial** with full platform access (no credit card required); no permanent free tier. | **~$318.9M** annual revenue (~$135M–$170M market cap) |
+| [Klipfolio (Klips & PowerMetrics)](https://klipfolio.com) | Cloud BI and KPI dashboarding platform designed for tracking and sharing real-time HR, recruiting, and operational metrics. | **$19–$49/month** (entry SMB) / **$90–$120/month** (core Pro, billed annually) | **14-day free trial** with full feature access; no permanent free tier. | **~$14M–$15.5M** est. ARR ($17.3M total funding) |
+| [Metabase Cloud](https://metabase.com) | Fully managed hosted version of Metabase offering automated Slack/email dashboard pulses, embedded analytics, and interactive exploration. | **$100/month** (Cloud Starter, includes 5 users; ~$90/mo billed annually) | **14-day free trial** for Cloud Starter & Pro; **Open Source** self-hosted tier is free forever (unlimited users). | **~$13M–$16M** est. ARR (~$120M est. valuation) |
+| [Geckoboard](https://geckoboard.com) | Real-time KPI dashboard software built for displaying live team metrics on TV screens and sending automated Slack and email snapshots. | **$60–$79/month** (Essentials, 1–2 dashboards, 1 editor) | **14-day free trial** with full access (no credit card required); no permanent free tier. | **~$3.5M** est. ARR ($1.5M total funding) |
